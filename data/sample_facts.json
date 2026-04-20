@@ -1,0 +1,12 @@
+[
+  {
+    "topic": "RAG",
+    "summary": "RAG improves grounding by injecting retrieved context into prompts.",
+    "benefit": "Better factuality and controllability"
+  },
+  {
+    "topic": "Vector Search",
+    "summary": "Embeddings map text to numeric vectors used for nearest-neighbor retrieval.",
+    "benefit": "Fast semantic retrieval"
+  }
+]

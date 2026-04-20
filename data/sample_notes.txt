@@ -1,0 +1,4 @@
+RAG (Retrieval-Augmented Generation) combines retrieval and generation.
+The core idea is to retrieve relevant knowledge chunks and provide them as context to a language model.
+This reduces hallucinations and improves factual accuracy for domain-specific questions.
+Chunk overlap can preserve continuity when key facts span chunk boundaries.

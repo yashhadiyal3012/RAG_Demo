@@ -1,0 +1,46 @@
+Go to project folder
+powershell
+cd F:/RAG
+
+Create virtual environment (only first time)
+powershell
+python -m venv .venv
+
+Activate virtual environment
+powershell
+Activate.ps1
+
+Install dependencies
+powershell
+pip install -r requirements.txt
+
+Set your Groq API key in env file
+Open .env and set:
+GROQ_API_KEY=your_real_key_here
+
+Put your PDF/TXT/JSON files inside data
+
+Build/rebuild vector index
+powershell
+python main.py ingest --reindex
+
+Ask a question (with retrieved chunks shown)
+powershell
+python main.py ask "What is the main idea of this document?" --show-context
+
+Run demo command
+powershell
+python main.py demo
+
+Optional: run FastAPI server
+powershell
+uvicorn app.api:app --reload
+
+Optional: run Streamlit UI
+powershell
+streamlit run streamlit_app.py
+
+Quick one-shot flow (after activation):
+powershell
+python main.py ingest --reindex
+python main.py ask "Summarize this document in simple words" --show-context
